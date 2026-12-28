@@ -1,0 +1,38 @@
+{
+  "name": "dsh-autonomous-iteration-learning",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "自主迭代学习插件：把短视频剪辑、茶内容起号、自我迭代巡检与产品图归档的方法固化为长期可调用技能与工作约定。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lim4399775-spec/dsh-autonomous-iteration-learning.git"
+  },
+  "homepage": "https://github.com/lim4399775-spec/dsh-autonomous-iteration-learning#readme",
+  "bugs": {
+    "url": "https://github.com/lim4399775-spec/dsh-autonomous-iteration-learning/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "prompts",
+    "skills",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

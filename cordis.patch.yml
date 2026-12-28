@@ -1,0 +1,4 @@
+- insert:
+    - id: autonomous-iteration-learning
+      name: dsh-autonomous-iteration-learning
+      config: {}
